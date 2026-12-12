@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "group",
+    "repos": [
+      "SwEnt-FestivAR/FestivAR",
+      "AlphaXT38G/notes_ba5",
+      "SalimMc/Dashboard-maker",
+      "AlphaXT38G/notes-engine"
+    ]
+  },
+  "sections": [
+    "projects",
+    "contributors",
+    "activity",
+    "pull-requests",
+    "issues",
+    "code",
+    "trends"
+  ],
+  "settings": {
+    "timezone": "Europe/Paris",
+    "account": "SalimMc"
+  }
+}
