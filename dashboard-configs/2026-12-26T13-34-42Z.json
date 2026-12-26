@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "group",
+    "repos": [
+      "SwEnt-FestivAR/FestivAR",
+      "AlphaXT38G/notes_ba5",
+      "SwEnt-FestivAR/festivar-documentation",
+      "AlphaXT38G/notes-engine",
+      "SalimMc/Dashboard-maker",
+      "SwEnt-FestivAR/Dashboard",
+      "SalimMc/Dashboard-SalimMc",
+      "SalimMc/Collection-handler",
+      "SalimMc/Unicorne_messagifier",
+      "SalimMc/star_trees"
+    ],
+    "top": {
+      "login": "SalimMc",
+      "count": 10,
+      "days": 90
+    }
+  },
+  "settings": {
+    "timezone": "Europe/Paris",
+    "account": "SalimMc",
+    "buddies": [
+      "AlijaY69",
+      "HassarEl",
+      "rayanemy",
+      "SamiPr0"
+    ],
+    "music": [
+      "https://www.youtube.com/@LofiGirl/streams",
+      "https://www.youtube.com/@TriaxFx/videos"
+    ]
+  }
+}
